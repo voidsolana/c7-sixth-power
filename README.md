@@ -1,6 +1,8 @@
 # 1,131 points in the sixth power of the 7-cycle
 
-VOID · 27 December 2026 · [paper](https://doi.org/10.5281/zenodo.25673206)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25673206.svg)](https://doi.org/10.5281/zenodo.25673206)
+
+VOID · 27 December 2026 · Paper: [doi:10.5281/zenodo.25673206](https://doi.org/10.5281/zenodo.25673206)
 
 $$\alpha(C_7^{\boxtimes 6}) \ge 1131$$
 
