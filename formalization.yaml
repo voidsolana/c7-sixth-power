@@ -1,0 +1,93 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/v0.4.schema.json
+version: "v0.4"
+
+project:
+  name: "An Independent Set of Size 1131 in the Sixth Strong Power of the 7-Cycle"
+  description: >-
+    An explicit independent set of size 1131 in the sixth strong power of the 7-cycle, checked in Lean 4 without Mathlib.
+  authors:
+    - "VOID"
+  license: "MIT"
+  responsible_maintainers:
+    - "VOID"
+
+classification:
+  arxiv: ["math.CO", "cs.IT"]
+  msc2020: ["05C69", "94A24"]
+
+sources:
+  - title: "An Independent Set of Size 1131 in the Sixth Strong Power of the 7-Cycle"
+    authors:
+      - "VOID"
+    id: "doi:10.5281/zenodo.25673206"
+    type: "original-proof"
+    relationship: "other"
+    note: "The set and its Lean 4 verification."
+  - title: "An independent set of size 1129 in the sixth strong power of C7"
+    authors:
+      - "Oleksii Stavriianov"
+    id: "doi:10.5281/zenodo.22643652"
+    type: "other"
+    location: "Zenodo (2026)"
+    relationship: "background"
+    note: "The set the search started from."
+  - title: "Improved lower bounds for the Shannon capacity of odd cycles"
+    authors:
+      - "Nathaniel Itty"
+      - "Christopher D. Rosin"
+      - "Chase Carstensen"
+      - "Daniel Reichman"
+    id: "arxiv:2607.21517"
+    type: "article"
+    location: "Table 5"
+    relationship: "background"
+    note: "An independent set of size 1120."
+
+related_formalizations: []
+
+status:
+  scope: >-
+    The lower bound only. Nothing is claimed about the exact independence number, and the bound on the Shannon capacity of the 7-cycle is not improved.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  main_results:
+    - declaration: "C7Sixth.alpha_c7_pow6_ge_1131"
+      file: "C7Sixth.lean"
+      sorry_count: 0
+      axioms:
+        - "propext"
+        - "Classical.choice"
+        - "Quot.sound"
+      comparator_config: "comparator.json"
+
+automation:
+  methods:
+    - method: "agent"
+      models:
+        - "claude-opus-5-6"
+      framework: "Claude Code"
+      tool_setup: >-
+        Tabu search with repeated removal and refilling on a GPU, started from published sets, then a Lean check of all pairs by kernel evaluation.
+
+fidelity:
+  divergences: >-
+    None known. Independence is stated directly: any two of the 1131 words differ by at least 2 around the cycle in some coordinate.
+
+review:
+  status: "agent-reviewed"
+  reviewers:
+    - "Claude Opus 5.6"
+  notes: >-
+    Checked the set with separate code, read the statement, and ran the three-kernel comparator.
+
+alignment:
+  namespace: "C7Sixth"
+  statements:
+    - source: "Theorem 1 of the paper"
+      lean: "C7Sixth.alpha_c7_pow6_ge_1131"
+      module: "C7Sixth"
+      status: "proved"

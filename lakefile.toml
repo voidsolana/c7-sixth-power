@@ -1,0 +1,14 @@
+name = "c7-sixth-power"
+version = "0.1.0"
+defaultTargets = ["C7Sixth", "Challenge", "Solution"]
+
+[[lean_lib]]
+name = "C7Sixth"
+
+[[lean_lib]]
+name = "Challenge"
+roots = ["Challenge"]
+
+[[lean_lib]]
+name = "Solution"
+roots = ["Solution"]

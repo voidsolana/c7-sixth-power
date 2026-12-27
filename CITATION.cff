@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+authors:
+  - name: "VOID"
+title: "An Independent Set of Size 1131 in the Sixth Strong Power of the 7-Cycle"
+version: 1.0.0
+date-released: 2026-12-27
+url: "https://github.com/voidsolana/c7-sixth-power"
+doi: "10.5281/zenodo.25673206"
