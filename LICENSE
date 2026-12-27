@@ -14,7 +14,3 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
 COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR
 OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
-
-This license covers the files of this repository written by VOID (strip.py, chk_patch.py, pool.py, replay.sh, the new
-lines of lean/sixty-lean.patch and the logs). The patch also shows context lines from Jason Champagne's
-champagnej/c7-matching-9a (no license stated) and Felix Kamieth's shannon-c7-9a-lean (MIT).
